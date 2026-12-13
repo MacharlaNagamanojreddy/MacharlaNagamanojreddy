@@ -10,11 +10,11 @@
 
 ## 👋 About me
 
-I build **performance-driven systems**: race-replay and pit-strategy simulation on one side, and AI agents that stop and ask a human before every sensitive action on the other. I like projects where the numbers have to be right and the failure modes are designed in, not discovered later.
+I'm an AI & Data Science student in Hyderabad. I build AI agents that ask a human before every sensitive action, RAG assistants that cite their sources, and tools for F1 race replay and pit-strategy analysis.
 
-- 🔭 **Now building:** [m8c](https://github.com/MacharlaNagamanojreddy/m8c), an agent platform for business work, and a [RAG knowledge assistant](https://github.com/MacharlaNagamanojreddy/enterprise-ai-knowledge-assistant) with verified citations
+- 🔭 **Now building:** [m8c](https://github.com/MacharlaNagamanojreddy/m8c), an agent platform for business work, and [Lumen](https://github.com/MacharlaNagamanojreddy/enterprise-ai-knowledge-assistant), a RAG assistant with verified citations
 - 🏎️ **Into:** simulation modeling and motorsport analytics
-- 💬 **Ask me about:** human-in-the-loop AI agents, RAG, FastAPI back ends, F1 telemetry
+- 🧰 **Work with:** Python, FastAPI, LangGraph, React/TypeScript, PostgreSQL (pgvector) and Docker
 
 ## 🛠️ Tech stack
 
@@ -41,8 +41,8 @@ I build **performance-driven systems**: race-replay and pit-strategy simulation 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/MacharlaNagamanojreddy/enterprise-ai-knowledge-assistant">📚 Enterprise AI Knowledge Assistant</a></h3>
-      <p>Full-stack RAG assistant with grounded answers, verified citations and role-based access.</p>
+      <h3><a href="https://github.com/MacharlaNagamanojreddy/enterprise-ai-knowledge-assistant">📚 Lumen</a></h3>
+      <p>Enterprise knowledge assistant: ask questions across company documents and get streamed answers, each claim linked to a verified source.</p>
       <p><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></p>
     </td>
     <td width="50%" valign="top">
@@ -76,6 +76,6 @@ I build **performance-driven systems**: race-replay and pit-strategy simulation 
 
 <div align="center">
 
-<sub>Always building something. Say hi on <a href="https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/">LinkedIn</a>.</sub>
+<sub>Find me on <a href="https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/">LinkedIn</a>.</sub>
 
 </div>
