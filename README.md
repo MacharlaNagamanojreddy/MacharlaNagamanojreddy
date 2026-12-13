@@ -69,8 +69,8 @@ I'm an AI & Data Science student in Hyderabad. I build AI agents that ask a huma
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MacharlaNagamanojreddy&show_icons=true&hide_border=true&theme=tokyonight" alt="Manoj's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MacharlaNagamanojreddy&layout=compact&hide_border=true&theme=tokyonight" alt="Manoj's most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MacharlaNagamanojreddy&show_icons=true&hide_border=true&hide_rank=true&theme=tokyonight" alt="Manoj's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MacharlaNagamanojreddy&layout=compact&hide_border=true&theme=tokyonight&hide=jupyter%20notebook" alt="Manoj's most used languages, mostly Python and TypeScript" />
 
 </div>
 
